@@ -1,6 +1,7 @@
 # Table des matières
-```toc
-```
+
+- [Informations](https://github.com/DylanBerney/BCKP/wiki/Plan-de-backup#informations-)
+- [Stratégie de Backup classique](https://github.com/DylanBerney/BCKP/wiki/Plan-de-backup#strat%C3%A9gie-backup-classique-)
 # Informations :
 
 ## Données des utilisateurs :
@@ -19,7 +20,7 @@
 
 # Stratégie backup classique :
 
-![[BackupStrategy.png]]
+![BackupStrategy](assets/BackupStrategy.png)
 Sources : https://www.backupcalculator.com/
 Sebasant sur :
 - 30 PC
