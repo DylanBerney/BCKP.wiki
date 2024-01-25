@@ -27,8 +27,7 @@
 | 1 Serveur AD | 40 Gb | 40 Gb |
 | 4 Espaces commun | 10 Gb | 40 Gb |
 | 100 répertoires personnelles | 5 Gb | 500 Gb |
-|  |  |  |
-| Total des données à regarder : |  | 740 Gb |
+| Total des données à sauvegarder : |  | 740 Gb |
 # Stratégie backup classique :
 
 ![BackupStrategy](assets/BackupStrategy.png)
