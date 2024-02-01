@@ -3,11 +3,16 @@
 - [Informations](https://github.com/DylanBerney/BCKP/wiki/Plan-de-backup#informations-)
 	- [Données utilisateurs](https://github.com/DylanBerney/BCKP/wiki/Plan-de-backup#donn%C3%A9es-des-utilisateurs-)
 	- [Nombre de données sauvegardé chaque semaine](https://github.com/DylanBerney/BCKP/wiki/Plan-de-backup#nombre-de-donn%C3%A9es-sauvegard%C3%A9-chaque-semaine)
-		- [Données utilisateurs chaque semaines :](https://github.com/DylanBerney/BCKP/wiki/Plan-de-backup#donn%C3%A9es-utilisateurs-chaque-semaines-)
-		- [Données serveurs chaque semaines :](https://github.com/DylanBerney/BCKP/wiki/Plan-de-backup#donn%C3%A9es-serveurs-chaque-semaines-)
-		- []()
+		- [Données utilisateurs de départ](https://github.com/DylanBerney/BCKP/wiki/Plan-de-backup#donn%C3%A9es-utilisateurs-de-d%C3%A9part-)
+		- [Données serveurs de départ](https://github.com/DylanBerney/BCKP/wiki/Plan-de-backup#donn%C3%A9es-serveurs-de-d%C3%A9part-)
+		- [Données utilisateurs incrémentiel à sauvegarder chaque semaines](https://github.com/DylanBerney/BCKP/wiki/Plan-de-backup#donn%C3%A9es-utilisateurs-incr%C3%A9mentiel-%C3%A0-sauvegarder-chaque-semaines-)
+		- [Données serveurs incrémentiel à sauvegarder chaque semaines](https://github.com/DylanBerney/BCKP/wiki/Plan-de-backup#donn%C3%A9es-serveurs-incr%C3%A9mentiel-%C3%A0-sauvegarder-chaque-semaines-)
 - [Stratégie backup choisie](https://github.com/DylanBerney/BCKP/wiki/Plan-de-backup#strat%C3%A9gie-backup-choisie-)
 	- [Différencier les données serveur et utilisateurs.](https://github.com/DylanBerney/BCKP/wiki/Plan-de-backup#diff%C3%A9rencier-les-donn%C3%A9es-serveur-et-utilisateurs)
+	- [Feuille de calcul](https://github.com/DylanBerney/BCKP/wiki/Plan-de-backup#feuille-de-calcul)
+	- [Solutions de backup possible](https://github.com/DylanBerney/BCKP/wiki/Plan-de-backup#solutions-de-backup-possible-)
+		- [Documentation](https://github.com/DylanBerney/BCKP/wiki/Plan-de-backup#documentation-)
+		- [Tableau des logiciels](https://github.com/DylanBerney/BCKP/wiki/Plan-de-backup#tableau-des-logiciels-)
 # Informations :
 
 ## Données des utilisateurs :
