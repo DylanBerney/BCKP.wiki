@@ -3,7 +3,10 @@
 - [Informations](https://github.com/DylanBerney/BCKP/wiki/Plan-de-backup#informations-)
 	- [Données utilisateurs](https://github.com/DylanBerney/BCKP/wiki/Plan-de-backup#donn%C3%A9es-des-utilisateurs-)
 	- [Nombre de données sauvegardé chaque semaine](https://github.com/DylanBerney/BCKP/wiki/Plan-de-backup#nombre-de-donn%C3%A9es-sauvegard%C3%A9-chaque-semaine)
-- [Stratégie backup choisie](https://github.com/DylanBerney/BCKP/wiki/Plan-de-backup#strat%C3%A9gie-backup-classique-)
+		- [Données utilisateurs chaque semaines :](https://github.com/DylanBerney/BCKP/wiki/Plan-de-backup#donn%C3%A9es-utilisateurs-chaque-semaines-)
+		- [Données serveurs chaque semaines :](https://github.com/DylanBerney/BCKP/wiki/Plan-de-backup#donn%C3%A9es-serveurs-chaque-semaines-)
+- [Stratégie backup choisie](https://github.com/DylanBerney/BCKP/wiki/Plan-de-backup#strat%C3%A9gie-backup-choisie-)
+	- [Différencier les données serveur et utilisateurs.](https://github.com/DylanBerney/BCKP/wiki/Plan-de-backup#diff%C3%A9rencier-les-donn%C3%A9es-serveur-et-utilisateurs)
 # Informations :
 
 ## Données des utilisateurs :
