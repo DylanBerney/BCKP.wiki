@@ -23,7 +23,7 @@
     -  des répertoires personnelles pour les 100 employés (5go par employés)
 ## Nombre de données sauvegardé chaque semaine
 
-![Backup_Schéma](assets/Schéam_backup.jpg)
+![Backup_Schema](assets/Schema_backup.jpg)
 
 ### Données utilisateurs chaque semaines :
 | Nombre d'éléments | Données à sauvegarder par machines | Données totale par section |
